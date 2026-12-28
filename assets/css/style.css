@@ -189,3 +189,10 @@ figcaption { margin-top: 8px; color: var(--muted); font-size: 14px; line-height:
   .bar, .foot { display: none; }
   main { padding: 0; }
 }
+
+/* Footnotes: superscript link in the text, note at the end with a link back */
+.fn-ref a { text-decoration: none; padding: 0 2px; }
+.footnotes { border-top: 1px solid var(--line); margin-top: 36px; padding-top: 14px; font-size: 15px; color: var(--muted); }
+.footnotes ol { margin: 0; }
+.fn-ref, .footnotes li { scroll-margin-top: 90px; }
+.fn-back { text-decoration: none; margin-left: 4px; }
