@@ -130,7 +130,7 @@ def page_html(meta, body, path)
       <a class="skip" href="#main">Skip to content</a>
       <header class="bar">
         <div class="bar__inner">
-          <a class="bar__title" href="/">#{SITE}</a>
+          <a class="bar__title" href="/"><img class="bar__logo" src="/favicon.svg" alt="" width="30" height="30">#{SITE}</a>
           <input class="burger" type="checkbox" id="burger" aria-label="Toggle menu">
           <label class="burger-btn" for="burger">Menu</label>
           <nav aria-label="Main">
